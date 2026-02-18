@@ -27,4 +27,5 @@ Data for the paper.
   - **`data/scouting/`** — Scouting data (stiffness maps, high-level CSVs)
   - **`stiffness_map.py`** — Script for stiffness map visualization
   - **`generate_velocity_plots.py`** — Script to generate velocity plots
+To run the script, change the file name to the corresponding data files.
 
